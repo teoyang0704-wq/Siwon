@@ -1,0 +1,31 @@
+지금까지의 주요 결과와 다시 만드는 방법 ( 정리). 기록 원문은 예상_가속_가설시험.txt (괄호 = 기록 속 꼬리표).
+/tmp 도구는 전부 도구_백업/ 에 복사해 둠 → 환경이 초기화되면: cp 도구_백업/* /tmp/ (그리고 /tmp/envchk/BASE, /tmp/NEWENV 도 필요하면 다시 만들기)
+뇌 코드는 siwon/ (life.py·brain.py·hippo.py·motor.py·speech.py 등). 장치는 모두 환경 변수로 켜고 끔 — 새 장치는 기본 꺼짐이라 옛 결과는 그대로 재현됨.
+
+1. 어휘(말하기) 폭발 — 통과 (LB 판정)
+ 모델: LB = NX + 공동 참여 묶기 + 못 알아봄 + 사람 수준 명사 빈도. 깃발: 도구_백업/LB_FLAGS
+ 실행: EXTRA="$(cat /tmp/LB_FLAGS)" setsid nohup bash /tmp/nrhn_run.sh 34 LB (37도 같게; 9→24개월 약 4.2시간)
+ 결과: 공정 이름 12·15·18·21·24개월 LB34 5·16·35·71·127, LB37 5·12·32·83·149 (24/18 = 3.6·4.7). 저장본 LB34_m12·m24, LB37_m12·m24.
+ 주의: '공정 이름' = 시원이 안에서 센 값(보던 물건 이름을 스스로 말함). 말하기 길을 바꾸면 다시 재야 함.
+2. 퍼즐(상호 배타) — 통과 (PZ-P2, '말로 예측하기': 제 이름 기대는 이미 2번 이상 말한 이름에만)
+ 실행: python3 /tmp/pz_prod.py <저장본들> (NX34·37·41·42의 12·18·24개월)
+ 결과: 평균 12·18·24개월 .510·.613·.747 (사람: 14개월 없음 → 17~18개월 생김).
+ 주의: 저장본으로 잰 시험(삶 속 실제 시선은 아직 안 잼). '말해 본 경험'에 기대므로 말하기 길을 바꾸면 다시 재야 함.
+3. 입 효과(낱말 단위) — 사람과 가까움 (정정 2): NX34 r .16, NX37 .18 (사람 r .075).
+4. 두 낱말 잇기 — 섞임: TWO 결과는 사람과 비슷했으나 TWO-P(외운 덩이 뺌)는 불통과(너무 일찍 이음).
+5. 알아듣기(이름 → 물건, 보며 듣기 측정) — 사람과 .05 안 (NK-ALL, EMAIL-SET)
+ 재생: env $(cat /tmp/replay_env) SIWON_SEGCHUNK=1 SIWON_TPFB=1 REF_T=0.5 NAMEMISS_PTS=pts:15:.56,18:.61,21:.34,25:.27 JA_PTS=pts:6:.189,9:.189,12:.229,15:.343,18:.481 NOUNKEEP=0.655 NOUNKEEP_SET=all CDI_MARGIN=1 AOA_TAG=NKA_34 python3 /tmp/hippo_replay.py NX34 NX34_m24 NKA_34
+ 측정: LWL_C=0.708 python3 -I /tmp/lwl_sim5.py <Peekbank 1_d_trial.csv> marg_NKA_*.json. 그림: fig_siwon_vs_peekbank.png
+6. 블라인드(12개월): 17/24 — 1개 차이로 구분됨 (TURING-12). 단서: '어' 9배, 어른 감탄사, 첫 낱말 다름, 너무 또렷함.
+7. 말하기 기준 묶음 v1: 말하기_기준묶음.txt (말하기 새 설계는 이것으로만 판정).
+
+( 추가)
+8. 못 들음 절단(AUDMOTOR+DEAF) — P1 ✓ 들음 8개월 시작 / P2 ✓ 못 들음 18개월까지 시작 안 함(약한 시험). 사람은 결국 시작(11~25개월) → '두 번째 길' 필요 예측.
+ 실행: SP="$(cat /tmp/BH2_FLAGS)" bash /tmp/birth_chain.sh BH34 1 2 18 / SP="$(cat /tmp/BD_FLAGS) SIWON_AM_DAILY=1" bash /tmp/birth_chain.sh BD34 1 2 18
+ 잼: python3 -I /tmp/canon_track.py BH34 BD34. 주의: BH34는 자음 잠김 버그(ㄱ 100%)가 있던 판 — 말소리 판정에는 쓰지 말 것.
+9. 자폐 쪽 절단(ASD-A) — 공동 참여(Adamson 2009 비) + 이름 불릴 때 보기(Bianco & Yu 2025 비)만 바꿔 재생:
+ env $(cat /tmp/replay_env) SIWON_SEGCHUNK=1 SIWON_TPFB=1 REF_T=0.380 NAMEMISS_PTS=pts:15:.56,18:.61,21:.34,25:.27 JA_PTS=pts:6:.138,9:.140,12:.163,15:.212,18:.236 NOUNKEEP=0.655 NOUNKEEP_SET=all CDI_MARGIN=1 AOA_TAG=ASDA_34 python3 /tmp/hippo_replay.py NX34 NX34_m24 ASDA_34
+ 잼: python3 -I /tmp/asd_ratio.py 34 41 → 12개월 .50·.67, 14개월 .53·.61(사람 .36·.33) = 사람 지연의 약 55%(로그).
+10. 옹알이 자음 새 장치(AMPRIOR): SP="$(cat /tmp/BH2_FLAGS) SIWON_AMPRIOR=1" bash /tmp/birth_chain.sh AP1 1 2 18 (AP2: 3 4). 잼: /tmp/b9.py AP1B, /tmp/battery_lc.py AP1 14.99
+11. 옹알이 자음 확실하게( 저녁): 기본값 판 6명(AP1·2·3·4·7·8) B9·B12·P1 모두 ✓ / 대조(SIWON_AMP_NOINNATE=1) CA1(21 22)·CA2(23 24) B9 ✗✗.
+ 대조 실행: SPX="$(cat /tmp/AP7_FLAGS) SIWON_AMP_NOINNATE=1"; 태어나서 9개월까지 run_new.py CA1B 21 21 22 9 (birth_chain.sh 첫 줄과 같은 설정). 잼: /tmp/b9.py CA1B CA2B AP1B …

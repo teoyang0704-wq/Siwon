@@ -1,0 +1,340 @@
+# 세계 사람들의 말 (2) 시원이에게 하는 말이 아니라, 다른 사람들끼리 주고받는 대화 (엿듣는 말)
+# 형식: [scene:장소] 다음 줄부터 '말하는사람>듣는사람|말'
+# 장소: home(엄마·아빠), grandma(엄마·외할머니), phone(엄마가 통화, 엄마 말만 들림), daycare, playground, relatives, mart
+# 사람: mom, dad, grandma, teacher, kid(다른 아이), other(다른 어른: 다른 아이의 엄마·아빠·친척)
+
+[scene:home]
+mom>dad|여보, 나 오늘 진짜 힘들었어.
+dad>mom|왜, 무슨 일 있었어?
+mom>dad|{ni}가 낮잠을 하나도 안 잤어.
+dad>mom|오늘은 내가 재울게. 당신 먼저 씻어.
+
+[scene:home]
+dad>mom|나 내일 회식이야.
+mom>dad|또? 일찍 와.
+dad>mom|알았어. 열 시 전에 올게.
+
+[scene:home]
+mom>dad|당신 내 충전기 봤어?
+dad>mom|식탁 위에 있던데.
+mom>dad|아, 찾았다. 고마워.
+
+[scene:home]
+dad>mom|배고프다. 저녁 뭐야?
+mom>dad|김치찌개. 당신이 상 좀 차려 줘.
+dad>mom|오케이. 숟가락 몇 개?
+mom>dad|세 개. {ni} 것도.
+
+[scene:home]
+mom>dad|나 이번 주말에 친구 좀 만나도 돼?
+dad>mom|그래, 내가 {n} 볼게.
+mom>dad|진짜? 고마워.
+
+[scene:home]
+dad>mom|이거 내가 버린다?
+mom>dad|아니, 그거 내 거야. 버리지 마.
+dad>mom|아, 미안.
+
+[scene:home]
+mom>dad|오늘 {ni}가 처음으로 혼자 숟가락질했어.
+dad>mom|진짜? 나도 보고 싶었는데.
+mom>dad|내일 아침에 봐. 또 할 거야.
+
+[scene:home]
+dad>mom|나 머리 아파.
+mom>dad|약 줄까? 서랍에 있어.
+dad>mom|내가 꺼낼게. 당신은 앉아 있어.
+
+[scene:home]
+mom>dad|당신이 설거지할래, 내가 할까?
+dad>mom|내가 할게. 당신은 쉬어.
+
+[scene:home]
+mom>dad|우리 다음 달에 바다 갈까?
+dad>mom|좋지. 나 휴가 내 볼게.
+mom>dad|{ni} 바다 처음이다.
+
+[scene:home]
+dad>mom|오늘 야구 이겼어!
+mom>dad|그래? 좋겠네.
+dad>mom|좋지. 나 기분 좋다.
+
+[scene:home]
+mom>dad|나 요즘 살쪘지?
+dad>mom|아니야, 그대로야.
+mom>dad|거짓말하지 마.
+
+[scene:home]
+dad>mom|휴대폰 좀 그만 봐야겠다. 나 눈 아파.
+mom>dad|그러니까. 나도 그래.
+
+[scene:home]
+mom>dad|당신 어머니가 전화하셨어.
+dad>mom|뭐라셔?
+mom>dad|주말에 오래. {n} 보고 싶으시대.
+dad>mom|알았어, 내가 전화드릴게.
+
+[scene:home]
+dad>mom|나 먼저 잘게. 내일 일찍 나가야 돼.
+mom>dad|응, 잘 자.
+
+[scene:home]
+mom>dad|이거 좀 들어 줘. 나 손이 없어.
+dad>mom|어디 놔? 여기?
+mom>dad|응, 거기. 고마워.
+
+[scene:home]
+dad>mom|내가 할게, 내가.
+mom>dad|됐어, 내가 하는 게 빨라.
+dad>mom|그럼 나는 {n} 볼게.
+
+[scene:home]
+mom>dad|당신 오늘 왜 이렇게 늦었어?
+dad>mom|미안. 차가 너무 막혔어.
+mom>dad|전화라도 하지.
+dad>mom|다음엔 꼭 할게.
+
+[scene:home]
+dad>mom|나 배불러. 당신 이거 먹을래?
+mom>dad|아니, 나도 배불러.
+
+[scene:home]
+mom>dad|나 내일부터 다시 일 나가는 거 걱정돼.
+dad>mom|잘할 거야. 걱정 마.
+mom>dad|{ni}가 어린이집에서 울면 어떡해.
+dad>mom|처음엔 다 울어. 금방 적응해.
+
+[scene:home]
+dad>mom|이번 달 카드값 많이 나왔다.
+mom>dad|기저귀랑 분유 때문에 그래.
+dad>mom|그렇지, 뭐.
+
+[scene:home]
+mom>dad|여보, 이것 좀 봐. {ni} 사진.
+dad>mom|하하, 표정 봐라. 나 닮았다.
+mom>dad|아니거든. 나 닮았거든.
+
+[scene:grandma]
+grandma>mom|서영아, 밥은 먹었냐?
+mom>grandma|응, 엄마. 먹었어.
+grandma>mom|애 키운다고 굶지 말고.
+
+[scene:grandma]
+mom>grandma|엄마, 이거 언제 다 했어?
+grandma>mom|어제 시장 문 닫고 했지.
+mom>grandma|힘들게 뭘 이렇게 많이 해.
+
+[scene:grandma]
+grandma>mom|너는 어릴 때 밤에 하나도 안 잤어.
+mom>grandma|진짜? 나도 그랬어?
+grandma>mom|그럼. 너 때문에 내가 얼마나 고생했는데.
+
+[scene:grandma]
+mom>grandma|엄마, 나 커피 마실 건데 엄마도 마실래?
+grandma>mom|나는 됐다. 밤에 잠 못 자.
+
+[scene:grandma]
+grandma>mom|민재는 요즘 바쁘냐?
+mom>grandma|응, 맨날 늦게 와.
+grandma>mom|그래도 착하잖여. 잘해 줘라.
+
+[scene:grandma]
+mom>grandma|엄마 무릎은 좀 어때?
+grandma>mom|그냥 그려. 비 오면 쑤시고.
+mom>grandma|병원 가 봐. 내가 같이 가 줄게.
+
+[scene:grandma]
+grandma>mom|이 옷 내가 사 왔어. {n} 입혀라.
+mom>grandma|엄마, 돈 쓰지 말라니까.
+grandma>mom|내 손주 내가 사 주는 건데 뭐.
+
+[scene:grandma]
+mom>grandma|엄마, 나 잠깐 나갔다 올게. {n} 좀 봐 줘.
+grandma>mom|그려, 다녀와라.
+
+[scene:phone]
+mom>grandma|여보세요? 응, 엄마.
+mom>grandma|응, 잘 지내. {ni}도 잘 커.
+mom>grandma|아니야, 안 와도 돼. 내가 갈게.
+mom>grandma|응, 응. 끊어, 엄마.
+
+[scene:phone]
+mom>grandma|엄마, 나야. 반찬 잘 먹었어.
+mom>grandma|응, {ni}가 장조림 엄청 잘 먹어.
+mom>grandma|토요일에 와? 알았어.
+
+[scene:phone]
+mom>other|여보세요? 어, 지은아! 오랜만이다.
+mom>other|응, 나 요즘 애 보느라 정신없어.
+mom>other|그래, 다음에 꼭 보자.
+
+[scene:phone]
+dad>other|네, 팀장님. 네, 제가 내일 확인하겠습니다.
+dad>other|네, 들어가세요.
+
+[scene:phone]
+dad>other|엄마, 나야. 응, 잘 지내.
+dad>other|{ni}? 잘 크지. 이번 주말에 갈게.
+
+[scene:daycare]
+kid>teacher|선생님, 물 주세요.
+teacher>kid|그래, 여기 있어. 천천히 마셔.
+
+[scene:daycare]
+kid>teacher|선생님, 얘가 내 거 가져갔어요.
+teacher>kid|그랬어? 같이 쓰자고 말해 볼까?
+kid>kid|내 거야! 줘!
+kid>kid|싫어, 내가 할 거야.
+
+[scene:daycare]
+kid>teacher|선생님, 나 쉬 마려워요.
+teacher>kid|그래, 화장실 가자.
+
+[scene:daycare]
+kid>teacher|선생님, 나 이거 그렸어요.
+teacher>kid|와, 멋지다! 이게 뭐야?
+kid>teacher|우리 엄마!
+
+[scene:daycare]
+kid>teacher|선생님, 우리 엄마 언제 와요?
+teacher>kid|간식 먹고 낮잠 자고 나면 오셔.
+
+[scene:daycare]
+kid>kid|같이 놀자.
+kid>kid|그래! 나 블록 할래.
+kid>kid|나도 블록 할래.
+
+[scene:daycare]
+kid>teacher|선생님, 안아 주세요.
+teacher>kid|이리 와. 졸려?
+
+[scene:daycare]
+kid>teacher|나 이거 싫어요. 안 먹을래요.
+teacher>kid|한 입만 먹어 볼까?
+kid>teacher|싫어요.
+
+[scene:daycare]
+teacher>kid|하윤아, 뭐 하고 싶어?
+kid>teacher|나 그림 그릴래요.
+teacher>kid|그래, 크레파스 줄게.
+
+[scene:daycare]
+kid>kid|이건 내 자리야.
+kid>kid|아니야, 내 자리야.
+teacher>kid|자리는 같이 앉는 거예요.
+
+[scene:daycare]
+kid>teacher|선생님, 나 넘어졌어요. 아파요.
+teacher>kid|어디 봐. 여기? 호 해 줄게.
+
+[scene:daycare]
+other>kid|민준아, 엄마 왔다!
+kid>other|엄마! 엄마 보고 싶었어.
+other>kid|엄마도. 오늘 뭐 했어?
+kid>other|나 블록 했어.
+
+[scene:daycare]
+kid>other|아빠, 안아 줘.
+other>kid|그래, 이리 와. 으쌰.
+kid>other|아빠, 나 까까 사 줘.
+other>kid|집에 가서 밥 먹고.
+
+[scene:daycare]
+kid>other|엄마, 나 오늘 울었어.
+other>kid|왜 울었어?
+kid>other|친구가 밀었어.
+
+[scene:playground]
+kid>other|엄마, 나 그네 탈래.
+other>kid|그래, 엄마가 밀어 줄게.
+kid>other|더 세게! 더 높이!
+
+[scene:playground]
+kid>other|엄마, 봐 봐! 나 혼자 내려왔어.
+other>kid|와, 잘했다!
+
+[scene:playground]
+kid>other|아빠, 나 목말라.
+other>kid|물 여기 있어.
+kid>other|나 이거 싫어. 주스 줘.
+
+[scene:playground]
+kid>kid|너 몇 살이야?
+kid>kid|나 세 살.
+kid>kid|나도 세 살!
+
+[scene:playground]
+kid>other|엄마, 집에 가기 싫어.
+other>kid|조금만 더 놀고 가자.
+kid>other|진짜? 약속!
+
+[scene:playground]
+kid>other|엄마, 저 멍멍이 만져도 돼?
+other>kid|주인한테 물어봐야지.
+
+[scene:playground]
+other>kid|서준아, 이제 가자.
+kid>other|싫어! 안 갈 거야!
+other>kid|셋 셀 때까지 와. 하나, 둘…
+kid>other|알았어, 갈게.
+
+[scene:playground]
+kid>kid|이거 내 모래야.
+kid>kid|같이 하자. 나도 할래.
+
+[scene:relatives]
+kid>other|엄마, 나 배고파.
+other>kid|조금만 기다려. 곧 밥 먹어.
+
+[scene:relatives]
+other>mom|서영아, 애가 벌써 이렇게 컸어?
+mom>other|응, 언니. 요즘 말도 조금씩 해.
+other>mom|우리 애는 이맘때 말 하나도 못 했어.
+
+[scene:relatives]
+kid>other|할머니, 나 용돈 줘.
+other>kid|아이고, 그려. 여기 있다.
+kid>other|고맙습니다!
+
+[scene:relatives]
+other>dad|민재야, 요즘 회사는 어떠냐?
+dad>other|그냥 그래요, 형. 바빠요.
+
+[scene:mart]
+kid>other|엄마, 나 이거 사 줘.
+other>kid|안 돼. 집에 많잖아.
+kid>other|하나만! 이거 하나만!
+
+[scene:mart]
+mom>dad|우유 두 개 담아.
+dad>mom|이거? 아니면 이거?
+mom>dad|파란 거. 그거 말고 옆에 거.
+
+[scene:mart]
+other>mom|이거 얼마예요?
+mom>other|저도 잘 모르겠어요. 저기 물어보세요.
+
+[scene:home]
+mom>dad|나 오늘 {n} 데리러 가는 거 늦을 것 같아.
+dad>mom|그럼 내가 갈게. 몇 시까지야?
+mom>dad|여섯 시 반.
+
+[scene:home]
+dad>mom|이거 어떻게 조립해? 설명서가 이상해.
+mom>dad|내가 볼게. 당신은 나사 좀 줘.
+
+[scene:home]
+mom>dad|나 당신한테 할 말 있어.
+dad>mom|뭔데? 무서워.
+mom>dad|아니, 나 다음 주에 수업 하나 더 맡았어.
+dad>mom|오, 잘됐다.
+
+[scene:home]
+dad>mom|우리 {ni} 나 보고 '아빠' 했어!
+mom>dad|진짜? 나는 '엄마' 아직 못 들었는데.
+dad>mom|아빠를 더 좋아하나 보다.
+
+[scene:home]
+mom>dad|오늘은 당신이 목욕시켜.
+dad>mom|알았어. 수건 어디 있어?
+mom>dad|욕실 서랍에.

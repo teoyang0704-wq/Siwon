@@ -1,0 +1,113 @@
+# 세계 사람들의 말 (4) 원하는 것을 말하는 장면
+# 아이가 손을 뻗거나 보챌 때, 어른이 아이의 마음을 짐작해서 아이 입장의 말로 물어봐 주는 말
+# {o}=아이가 뻗은 물건
+
+[interpret_obj:question]
+8-99|mom|{o} 줘? {o}?
+8-99|mom|이거? {o} 달라고?
+8-99|mom|아, {o} 갖고 싶어? 여기.
+10-99|mom|{o} 줘, 해 봐. 그럼 줄게.
+12-99|mom|손으로 가리키는 거 {o_ya}? {o} 줘?
+8-99|dad|{o}? 이거 달라고?
+8-99|dad|아~ {o} 줘? 오케이.
+8-99|grandma|{o} 달라고? 그려, 줄게.
+13-99|teacher|{o} 하고 싶어? 하고 싶어요, 해 볼까?
+
+[interpret_food:question]
+6-99|mom|맘마 줘? 배고파?
+6-99|mom|배고파? 맘마 달라고?
+10-99|mom|맘마 줘, 해 봐. 맘마 줘.
+14-99|mom|배고프면 '엄마, 밥 줘' 하는 거야.
+6-99|dad|배고파? 밥 달라고?
+6-99|grandma|아이고, 배고프다고? 맘마 달라고?
+13-99|teacher|배고파요? 밥 주세요, 해 볼까?
+
+[interpret_drink:question]
+6-99|mom|물 줘? 목말라?
+10-99|mom|물 달라고? 물 줘, 해 봐.
+6-99|dad|목말라? 물 줄까? 물 줘?
+13-99|teacher|목말라요? 물 주세요, 해 봐요.
+
+[interpret_hug:question]
+6-99|mom|안아 줘? 안아 달라고?
+10-99|mom|팔 벌렸네. 안아 줘, 해 봐.
+6-99|dad|안아 줘? 이리 와, 으쌰.
+6-99|grandma|안아 달라고? 할미가 안아 주께.
+13-99|teacher|안아 줄까? 안아 주세요, 해 봐요.
+
+[scene:daycare]
+kid>teacher|선생님, 나 밥 더 주세요.
+teacher>kid|그래, 조금 더 줄게.
+
+[scene:daycare]
+kid>teacher|선생님, 나 우유 줘요.
+teacher>kid|우유 여기 있어.
+
+[scene:daycare]
+kid>teacher|선생님, 안아 줘요. 나 졸려.
+teacher>kid|이리 와. 토닥토닥.
+
+[scene:daycare]
+kid>kid|그 공 나 줘.
+kid>kid|조금만 하고 줄게.
+
+[scene:daycare]
+kid>teacher|선생님, 나 목말라요. 물 주세요.
+teacher>kid|여기, 천천히 마셔.
+
+[scene:daycare]
+kid>teacher|나 빵 먹고 싶어요.
+teacher>kid|간식 시간에 먹자.
+kid>teacher|지금 먹고 싶어요.
+
+[scene:daycare]
+kid>teacher|선생님, 나 저거 줘요. 저 블록.
+teacher>kid|이거? 여기 있어.
+
+[scene:daycare]
+kid>kid|나도 줘. 나도 하고 싶어.
+kid>kid|그래, 하나 줄게.
+
+[scene:playground]
+kid>other|엄마, 물 줘. 목말라.
+other>kid|여기 있어. 꿀꺽꿀꺽.
+
+[scene:playground]
+kid>other|엄마, 나 배고파. 까까 줘.
+other>kid|가방에 있나 보자.
+
+[scene:playground]
+kid>other|아빠, 나 업어 줘. 다리 아파.
+other>kid|그래, 업혀.
+
+[scene:playground]
+kid>other|엄마, 저 공 줘.
+other>kid|이거? 자, 받아.
+
+[scene:playground]
+kid>other|아빠, 안아 줘.
+other>kid|으쌰. 무거워졌네.
+
+[scene:mart]
+kid>other|엄마, 나 바나나 먹을래.
+other>kid|집에 가서 먹자.
+
+[scene:mart]
+kid>other|아빠, 나 저 과자 줘.
+other>kid|하나만이다.
+
+[scene:relatives]
+kid>other|할머니, 나 떡 줘.
+other>kid|그려, 여기 있다.
+
+[scene:relatives]
+kid>other|엄마, 나 주스 줘.
+other>kid|컵에 따라 줄게.
+
+[scene:home]
+mom>dad|여보, 나 물 좀 줘.
+dad>mom|여기.
+
+[scene:home]
+dad>mom|나 배고파. 밥 줘.
+mom>dad|당신이 차려 먹어.

@@ -1,0 +1,144 @@
+# 세계 사람들의 말 (3) 다른 아이들이 어른에게 하는 말 (아이 입장의 말을 엿들을 기회)
+
+[scene:daycare]
+kid>teacher|선생님, 나 배고파요.
+teacher>kid|조금만 기다려. 간식 시간이야.
+kid>teacher|나 빵 먹고 싶어요.
+
+[scene:daycare]
+kid>teacher|선생님, 이거 뭐예요?
+teacher>kid|그건 나비야. 팔랑팔랑.
+kid>teacher|나비! 나도 나비 그릴래.
+
+[scene:daycare]
+kid>teacher|선생님, 나 잘했죠?
+teacher>kid|그럼, 정말 잘했어.
+
+[scene:daycare]
+kid>teacher|선생님, 나 졸려요.
+teacher>kid|그래, 여기 누워.
+kid>teacher|이불 덮어 주세요.
+
+[scene:daycare]
+kid>teacher|선생님, 나 이거 못 하겠어요.
+teacher>kid|같이 해 볼까? 여기를 잡고.
+kid>teacher|됐다! 나 했어요!
+
+[scene:daycare]
+kid>teacher|나 집에 갈래요. 엄마 보고 싶어요.
+teacher>kid|엄마 보고 싶구나. 조금만 기다리면 오셔.
+
+[scene:daycare]
+kid>kid|이거 나 줘.
+kid>kid|싫어. 내 거야.
+kid>teacher|선생님, 쟤가 안 줘요.
+teacher>kid|"빌려줄래?" 하고 물어보자.
+kid>kid|빌려줄래?
+kid>kid|응, 여기.
+
+[scene:daycare]
+kid>kid|나 무서워.
+kid>kid|괜찮아. 나 있어.
+
+[scene:daycare]
+kid>kid|우리 아빠 차 엄청 커.
+kid>kid|우리 아빠 차도 커!
+
+[scene:daycare]
+kid>teacher|선생님, 나 물감 하고 싶어요.
+teacher>kid|앞치마 입고 하자.
+kid>teacher|나 혼자 입을래요.
+
+[scene:daycare]
+kid>teacher|선생님, 손에 뭐 묻었어요.
+teacher>kid|씻으러 가자. 비누 칠하고.
+
+[scene:daycare]
+other>kid|지안아, 집에 가자.
+kid>other|아빠! 나 오늘 그림 그렸어.
+other>kid|진짜? 아빠 보여 줘.
+kid>other|여기! 이거 아빠야.
+
+[scene:daycare]
+kid>other|엄마, 나 업어 줘.
+other>kid|엄마 팔 아파. 손 잡고 걷자.
+kid>other|싫어, 업어 줘.
+
+[scene:daycare]
+kid>other|엄마, 나 내일 안 올래.
+other>kid|왜? 무슨 일 있었어?
+kid>other|친구가 나 안 놀아 줬어.
+
+[scene:playground]
+kid>other|아빠, 나 저기 올라갈래.
+other>kid|높은데? 아빠가 잡아 줄게.
+kid>other|나 혼자 할 수 있어!
+
+[scene:playground]
+kid>other|엄마, 나 쉬 마려.
+other>kid|빨리 가자. 참아, 참아.
+
+[scene:playground]
+kid>other|엄마, 이거 봐! 개미야.
+other>kid|우와, 개미가 뭐 들고 가네.
+kid>other|개미 집에 가?
+
+[scene:playground]
+kid>other|엄마, 나 아이스크림 먹고 싶어.
+other>kid|밥 먹고 먹자.
+kid>other|지금 먹고 싶단 말이야.
+
+[scene:playground]
+kid>other|아빠, 공 던져 줘.
+other>kid|간다! 받아!
+kid>other|또! 또 던져 줘!
+
+[scene:playground]
+kid>kid|나 먼저 탈래.
+kid>kid|아니야, 내가 먼저 왔어.
+other>kid|차례차례 타자.
+
+[scene:playground]
+kid>other|엄마, 나 넘어졌어.
+other>kid|어디 봐. 괜찮아, 피 안 나.
+kid>other|그래도 아파. 호 해 줘.
+
+[scene:relatives]
+kid>other|할머니, 나 이거 먹어도 돼?
+other>kid|그려, 많이 먹어라.
+
+[scene:relatives]
+kid>other|엄마, 나 저 형아랑 놀래.
+other>kid|그래, 다치지 말고.
+
+[scene:relatives]
+kid>other|삼촌, 나 비행기 태워 줘.
+other>kid|가자! 슈웅~
+kid>other|한 번 더!
+
+[scene:mart]
+kid>other|아빠, 나 카트 탈래.
+other>kid|그래, 여기 앉아.
+
+[scene:mart]
+kid>other|엄마, 이거 뭐야?
+other>kid|그건 키위야. 새콤해.
+kid>other|나 키위 먹을래.
+
+[scene:home]
+mom>dad|당신 오늘 {ni} 데리고 놀이터 좀 갔다 와.
+dad>mom|알았어. 나도 바람 좀 쐬자.
+
+[scene:home]
+dad>mom|나 오늘 {ni}랑 공놀이했는데 공을 나한테 던지더라.
+mom>dad|진짜? 언제 그렇게 컸지.
+
+[scene:home]
+mom>dad|요즘 {ni}가 '싫어'를 엄청 해.
+dad>mom|미운 세 살이 벌써 왔나.
+mom>dad|아직 두 살인데.
+
+[scene:grandma]
+grandma>mom|애가 고집이 세. 딱 너 어릴 때다.
+mom>grandma|엄마, 나 그렇게 고집 안 셌어.
+grandma>mom|셌어. 내가 다 기억혀.
