@@ -24,8 +24,9 @@ Rules I followed: write the prediction, the pass/fail rule and my expected chanc
 - Prediction: onset after implant would take about 10 months, outside 6.5. Expected 85%.
 - Result: **prediction wrong.** Onset came about 2 months later than without the freeze (5–6 months and 3–4 months), and the later implant was still faster. My hand calculation counted only babbling. It ignored early words, which also contain consonant + vowel syllables.
 
-**CIR** (running). Replication with 2 new deaf children grown with the current code.
-- Rule: same as CI, 4 of 4 runs pass. Expected 70%. Result: pending.
+**CIR**. Replication with 2 new deaf children grown with the current code.
+- Rule: same as CI, 4 of 4 runs pass. Expected 70%.
+- Result: **pass, 4/4.** Implant at 12 months: 4–5 months to onset (both children). At 18 months: 3–4 and 2–3 months. The later implant was faster in both. Together with the first child: 6/6 inside the human range.
 
 ## 2. Autism-like attention
 
