@@ -2,7 +2,7 @@
 
 Siwon is a simulated Korean infant. It starts with no language and learns from the speech its simulated family directs to it, and from hearing its own voice. Its growth schedules (body, babble stages, consonant inventory size) come from published infant data. No numbers were fit to the tests below.
 
-Each test was written down before it was run, in `prereg/predictions_log_ko.txt` (Korean). **An English summary of every reported test, including the failures, is in `prereg/PREDICTIONS_SUMMARY_EN.md`.** Pass/fail criteria were never changed after seeing results.
+Each test was written down before it was run, in `predictions_log_ko.txt` (Korean). **An English summary of every reported test, including the failures, is in `PREDICTIONS_SUMMARY_EN.md`.** Pass/fail criteria were never changed after seeing results.
 
 **How this was made:** I (Teo Yang) designed the experiments, chose the human data, and checked every result. The code was written with an AI assistant (Claude).
 
@@ -27,22 +27,21 @@ Each test was written down before it was run, in `prereg/predictions_log_ko.txt`
 
 ## Language
 
-The baby learns Korean, so the speech data and many strings in the code are Korean on purpose. I removed the (Korean) code comments from this public copy to keep it clean. Where each number comes from is written in the prediction log, and a fully commented version is available on request. The README and `prereg/PREDICTIONS_SUMMARY_EN.md` are in English. I am happy to translate any part on request.
+The baby learns Korean, so the speech data and many strings in the code are Korean on purpose. I removed the (Korean) code comments from this public copy to keep it clean. Where each number comes from is written in the prediction log, and a fully commented version is available on request. The README and `PREDICTIONS_SUMMARY_EN.md` are in English. I am happy to translate any part on request.
 
-## How to run (short)
+## Files
 
-- Raise a child from birth: `scripts/birth_run.sh TAG GENE_SEED LIFE_SEED END_MONTH`, with flags in `EXTRA` (for example `EXTRA="$(cat config/FIX3_FLAGS)"`; add `SIWON_DEAF=1` for a deaf child). Snapshots are saved as `TAG_m<month>`.
-- Continue a snapshot and record everything the child says: `python3 scripts/resume_log.py SRC_TAG NEW_TAG START_MONTH END_MONTH`.
-- Consonant + vowel share by month: `python3 scripts/canon_track.py TAG`.
+All files are in the top folder of this page (they were uploaded from a tablet, so the folders were flattened).
 
-## Layout
+- Model code: `brain.py`, `life.py`, `hippo.py`, `fastword.py`, `motor.py`, `speech.py`, `world.py`, and the other `.py` / `.c` / `.so` / `.txt` / `.json` files that make up the `siwon` package.
+- Run and analysis scripts: `run_new.py`, `resume_log.py`, `birth_run.sh`, `canon_track.py`, `hippo_replay.py`, `asd*`, `fig*`, and others.
+- Settings: `FIX3_FLAGS` (current best setup), `AP7_FLAGS`, `BH2_FLAGS`, `BD_FLAGS`, `NEWENV`, `BASE_ENV`.
+- Prediction log: `predictions_log_ko.txt` (Korean, the record), `PREDICTIONS_SUMMARY_EN.md` (English summary), `how_to_reproduce_ko.txt`, `speech_battery_ko.txt`.
+- Figures: `Figure1_cochlear_implant.png`, `Figure2_autism_like.png`, `fig1_comprehension.png`, `fig2_ablations.png`, `fig3_babble_consonants.png`.
 
-- `siwon/`: model code (`.so` files are compiled for Linux x86-64 from the `.c` files).
-- `scripts/`: run and analysis scripts. Many contain fixed local paths (for example `/home/claude/m3`, `/tmp`), which need to be changed.
-- `config/`: environment variables and flag sets. `FIX3_FLAGS` is the current best setup. The cochlear implant runs used `FIX3_FLAGS` with deafness switched off, resumed from a child raised deaf.
-- `prereg/`: the prediction and results log, how to reproduce each result, and the speech test definitions (all in Korean).
-- `figures/`: figures.
+**To run the code, download `siwon-github.zip`.** It has the same files in the original folder layout (`siwon/`, `scripts/`, `config/`, `prereg/`, `figures/`). Many scripts contain fixed local paths, which need to be changed. The `.so` files are compiled for Linux x86-64 from the `.c` files.
 
 ## Data not included
 
 Please get these under their own terms: TalkBank CHILDES Korean corpora (Ko, Ryu, Jiwon), Peekbank (`1_d_trial.csv`), Korean CDI norms (Wordbank).
+
